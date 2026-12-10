@@ -1,0 +1,17 @@
+{
+  "name": "magpie-plugin-omni",
+  "version": "0.2.0",
+  "description": "Omni 账号浏览器登录、每日签到与 Responses 历史轮次适配",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": ["index.mjs", "panel.mjs", "browser.mjs", "omni.middleware.mjs", "history.mjs", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test", "verify:gateway": "node scripts/verify-gateway.mjs", "verify:checkin": "node scripts/verify-checkin.mjs", "verify:live": "node scripts/verify-live.mjs" },
+  "keywords": ["magpie", "magpie-plugin", "opencode", "omni", "middleware"],
+  "license": "MIT",
+  "magpie": {
+    "icon": "https://sub.omniai.cc/logo.svg",
+    "name": "Omni 账号与历史适配",
+    "middleware": "./omni.middleware.mjs",
+    "options": { "provider": "omni", "maxUserTurns": 100, "maxModelTurns": 100 }
+  }
+}
