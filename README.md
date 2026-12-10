@@ -25,7 +25,7 @@ magpie quota omni
 
 也可选择「Omni 网页令牌（可自动签到）」，填写该站点 localStorage 中的 `auth_token` 和可选 `refresh_token`；可指定该账号的 API key，留空自动选取。纯「Omni API key」登录只能请求模型，不能签到。
 
-登录后，在 Magpie 设置中开启 Omni 的每日签到。与星驰相同，由 Magpie 按北京时间每天对每个账号调度，结果显示在账号用量卡片；插件不另设定时器。需要多个账号时，再运行一次登录并使用另一个账号。
+登录后，打开 Magpie「供应商 → Omni」，展开「高级」，在「Omni · 每日签到」中选择开启；也可在「用量」页的 Omni 账号卡片点击「自动签到」。开关由 Magpie 管理，不在插件的 JSON 选项里。与星驰相同，由 Magpie 按北京时间每天对每个账号调度，结果显示在账号用量卡片；插件不另设定时器。需要多个账号时，再运行一次登录并使用另一个账号。
 
 - 签到页面：<https://sub.omniai.cc/custom/daily-checkin>。
 - 实际接口：`GET /api/checkin/status`、`POST /api/checkin`，使用面板 JWT，与模型 API key 分开。
